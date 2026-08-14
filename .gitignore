@@ -1,0 +1,15 @@
+# Build output
+bin/
+out/
+target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
